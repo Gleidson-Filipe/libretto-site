@@ -12,7 +12,10 @@ body {
 main { max-width: 680px; margin: 0 auto; padding: 64px 24px; }
 h1 { font-size: 2rem; margin: 0 0 8px; }
 h2 { font-size: 1.15rem; margin: 32px 0 8px; }
-.lead { opacity: 0.75; }
+.lead, footer { color: #4a4c48; }
+@media (prefers-color-scheme: dark) {
+  .lead, footer { color: #b8bab4; }
+}
 a { color: #2e7d4f; }
 code { font-size: 0.9em; }
-footer { margin-top: 48px; opacity: 0.7; font-size: 0.9rem; }
+footer { margin-top: 48px; font-size: 0.9rem; }
